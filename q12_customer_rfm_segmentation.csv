@@ -1,0 +1,6 @@
+customer_segment,customer_count,customer_share_pct,avg_recency_days,avg_frequency,avg_monetary_value,segment_total_gmv
+High-Value Active,23388,25.05,112.1,1.04,262.34,6135704.61
+At-Risk Big Spenders,22770,24.39,363.0,1.05,267.57,6092631.06
+Standard / Dormant,35438,37.96,298.6,1.01,63.67,2256243.46
+Recent One-Time Buyers,11242,12.04,55.2,1.0,63.21,710614.53
+Champions,520,0.56,58.3,2.22,431.88,224580.09

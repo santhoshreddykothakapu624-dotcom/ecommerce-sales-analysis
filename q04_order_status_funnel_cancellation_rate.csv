@@ -1,0 +1,9 @@
+order_status,order_count,total_all_orders,share_of_orders_pct
+delivered,96478,99441,97.02
+shipped,1107,99441,1.11
+canceled,625,99441,0.63
+unavailable,609,99441,0.61
+invoiced,314,99441,0.32
+processing,301,99441,0.3
+created,5,99441,0.01
+approved,2,99441,0.0

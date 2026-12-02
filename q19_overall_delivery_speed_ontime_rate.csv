@@ -1,0 +1,2 @@
+delivered_orders_with_timestamps,on_time_orders,late_orders,on_time_delivery_rate_pct,avg_approval_days,avg_seller_handling_days,avg_carrier_transit_days,avg_total_delivery_days
+96470,88644,7826,91.89,0.43,2.8,9.33,12.56
